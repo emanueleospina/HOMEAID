@@ -1,6 +1,6 @@
 # HomeAid
  
-Entrepreneurship course project developed at Advantere School of Management (2024).
+Entrepreneurship course project developed at Universidad Pontificia de Comillas (2024).
  
 HomeAid is an app concept designed to help young adults navigate and troubleshoot common household appliances when living independently for the first time. The solution uses QR codes placed on appliances that redirect users to tutorials, guides, and troubleshooting resources.
  
